@@ -1,0 +1,17 @@
+# Your personal data and logins — never commit these
+.secrets/
+data/
+*.tmp
+browser.json
+oauth.json
+*token*.json
+.env
+
+# Python / tooling
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.DS_Store
